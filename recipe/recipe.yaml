@@ -26,18 +26,13 @@ requirements:
     - setuptools
   run:
     - jsonpath-ng >=1.6.1,<1.7.dev0
-    - pydantic >=2,<3
-    - pydantic-settings
-    - requests
-    - python >=${{ python_min }}
-    - beautifulsoup4 >=4.0.0
-    - chowlk-unofficial-fork ==0.0.2
     - openpyxl >=3,<4
     - pandas >=2,<3
-    - python-dotenv
-    - python-magic ==0.4.27
+    - pydantic >=2,<3
+    - pydantic-settings
     - rdflib <8,>=7
-    - pytables >=3,<4
+    - requests
+    - python >=${{ python_min }}
 
 tests:
   - python:
